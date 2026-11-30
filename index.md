@@ -31,6 +31,8 @@ The figure compares average visitor arrivals and hotel occupancy across periods;
 
 [View the Team 04 project repository](https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_G-Team_04-FinalProjectArchive)
 
+A supplementary analysis reproduces the monthly arrivals and overall occupancy comparisons from a public-data snapshot: [View the code, data and charts](https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_G-Team_04-FinalProjectArchive/tree/main/independent_reproduction). It is newly written and does not reproduce the original overnight-visitor correlation.
+
 ## Independent project: World Bank indicators
 
 **Research question:** How did GDP per capita and population change in China, Japan, the United Kingdom and the United States from 2000 to 2024?
