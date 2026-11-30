@@ -1,26 +1,33 @@
-# Xu Jialiang Data Science Portfolio
+# Xu Jialiang | Data Science Portfolio
 
 ## About me
-I am Xu Jialiang, a CISC7204 student developing practical skills in Python, data cleaning, visualization, reproducible analysis, and GitHub documentation.
+I am Xu Jialiang, a CISC7204 student developing skills in Python, data analysis, visualization and reproducible project documentation.
 
 ## Technical skills
-Python, CSV and JSON data handling, exploratory analysis, data visualization, Git and GitHub, Markdown documentation, and GitHub Pages.
+Python, Jupyter notebooks, data cleaning, exploratory analysis, data visualization, Markdown, Git and GitHub.
 
-## Featured project
-### Comparative GDP Per Capita and Population Trends
+## Featured team project: Macao visitor arrivals and hotel performance
 
-**Research question.** How did GDP per capita and total population change in China, Japan, the United Kingdom, and the United States from 2000 to 2024?
+**Research question:** How did Macao's visitor arrivals and hotel occupancy change from 2019 to September 2026, and how were overnight visits related to occupancy?
 
-![GDP per capita trend](https://github.com/MC66492-XU-JIALIANG/data-science-project/raw/main/gdp_per_capita_trend.png)
+**Approach:** Team 04 studied monthly public statistics from Macao's Statistics and Census Service (DSEC), compared periods, examined visitor composition and visualized associations. The project repository provides the notebook, data descriptions, results, figures and documentation.
 
-The GDP-per-capita chart shows that the United States remains the highest series in the comparison while China rises strongly from a lower starting point. The interpretation is descriptive because the series uses current US dollars and is not inflation-adjusted.
+![Comparison of visitor arrivals and hotel occupancy across periods](images/macao-periods.png)
 
-**Project repository.** https://github.com/MC66492-XU-JIALIANG/data-science-project
+The period comparison shows average monthly arrivals falling from 3.28 million in 2019 to 0.54 million during 2020–2022, then recovering to 3.01 million in the recovery period. The chart also compares hotel occupancy. Period definitions and sample sizes are shown in the figure and project documentation.
 
-**Current status.** Completed. The next revision will add inflation-adjusted measures and interactive country selection.
+![Overnight visitors and hotel occupancy scatterplot](images/macao-occupancy.png)
 
-## References
-World Bank. (2026). *Indicators API documentation*. https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation
+Overnight visitor volume and hotel occupancy were strongly associated across the 93 months (Pearson r = 0.960). This association does not establish that one caused the other.
 
-GitHub. (2026). *Creating a GitHub Pages site*. https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+**Limitations:** The analysis is descriptive, uses monthly aggregates, and cannot establish causal relationships. The underlying DSEC workbooks are not bundled; the repository explains how to obtain the original sources.
 
+**Status:** Completed team project, covering January 2019 to September 2026.
+
+[View the Team 04 project repository](https://github.com/MC66492-XU-JIALIANG/cisc7204-Class_G-Team_04-FinalProjectArchive)
+
+## Other work
+
+- [Comparative GDP per capita and population trends](https://github.com/MC66492-XU-JIALIANG/data-science-project): a descriptive World Bank indicators project. Current US dollar GDP figures are not inflation-adjusted.
+- [Assignment 01](https://github.com/MC66492-XU-JIALIANG/CISC7204-MC664925-2026GitHub)
+- [Assignment 02](https://github.com/MC66492-XU-JIALIANG/CISC7204-Assignment-02-MC664925)
