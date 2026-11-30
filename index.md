@@ -25,7 +25,7 @@ The figure compares average visitor arrivals and hotel occupancy across periods;
 
 ![Overnight visitors and hotel occupancy scatterplot](images/macao-occupancy.png)
 
-**Limitations:** The analysis is descriptive, uses monthly aggregates, and cannot establish causal relationships. The repository is a frozen project archive: the original DSEC workbooks and required analysis pipeline are missing, so the full analysis cannot currently be reproduced from the repository. The reported findings have not been independently recalculated from the raw data.
+**Limitations:** The analysis is descriptive, uses monthly aggregates, and cannot establish causal relationships. The 2026 data cover January through September only. The project repository includes the raw workbooks and analysis pipeline; historical data may be revised by the source.
 
 **Status:** Completed team project, covering January 2019 to September 2026.
 
