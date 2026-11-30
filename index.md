@@ -10,15 +10,20 @@ Python, Jupyter notebooks, data cleaning, exploratory analysis, data visualizati
 
 **Research question:** How did Macao's visitor arrivals and hotel occupancy change from 2019 to September 2026, and how were overnight visits related to occupancy?
 
-**Approach:** Team 04 studied monthly public statistics from Macao's Statistics and Census Service (DSEC), compared periods, examined visitor composition and visualized associations. The project repository provides the notebook, data descriptions, results, figures and documentation.
+### Project overview
+
+Team 04 examined how Macao's tourism recovered after the disruption of 2020–2022. Using monthly statistics from Macao's Statistics and Census Service (DSEC), the project compares visitor arrivals and hotel occupancy across periods and examines the relationship between overnight visitors and occupancy. The project covers January 2019 to September 2026.
+
+### Key findings reported by the team
+
+- Average monthly visitor arrivals fell from **3.28 million in 2019** to **0.54 million in 2020–2022**, then reached **3.01 million in the recovery period (2023–September 2026)**.
+- The project reports a strong association between monthly overnight visitor volume and hotel occupancy (**Pearson r = 0.960**, 93 months). This association does not establish causation.
 
 ![Comparison of visitor arrivals and hotel occupancy across periods](images/macao-periods.png)
 
-The period comparison shows average monthly arrivals falling from 3.28 million in 2019 to 0.54 million during 2020–2022, then recovering to 3.01 million in the recovery period. The chart also compares hotel occupancy. Period definitions and sample sizes are shown in the figure and project documentation.
+The figure compares average visitor arrivals and hotel occupancy across periods; the sample sizes and units are shown in the chart.
 
 ![Overnight visitors and hotel occupancy scatterplot](images/macao-occupancy.png)
-
-Overnight visitor volume and hotel occupancy were strongly associated across the 93 months (Pearson r = 0.960). This association does not establish that one caused the other.
 
 **Limitations:** The analysis is descriptive, uses monthly aggregates, and cannot establish causal relationships. The repository is a frozen project archive: the original DSEC workbooks and required analysis pipeline are missing, so the full analysis cannot currently be reproduced from the repository. The reported findings have not been independently recalculated from the raw data.
 
